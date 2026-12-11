@@ -1,0 +1,15 @@
+{
+  "name": "sorting-visualizer-backend",
+  "version": "1.0.0",
+  "description": "Node.js API that runs sorting algorithms and records every step for the React visualizer",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
